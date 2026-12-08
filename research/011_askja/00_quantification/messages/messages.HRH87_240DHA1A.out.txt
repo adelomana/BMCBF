@@ -1,0 +1,31 @@
+Tue Dec  8 11:41:30 GMT 2026
+/hpcdata/Mimir/adrian/research/011
+the scratch dir is:
+/scratch/users/adrian/1982292-QGEo
+
+about to copy files into scratch
+Tue Dec  8 11:41:30 GMT 2026
+Tue Dec  8 11:42:08 GMT 2026
+
+about to call fastp
+HRH87_240DHA1A_1.fq.gz
+HRH87_240DHA1A_2.fq.gz
+Tue Dec  8 11:42:08 GMT 2026
+Tue Dec  8 11:46:35 GMT 2026
+
+about to copy results out of scratch to my dirs
+HRH87_240DHA1A_1.fq.gz
+HRH87_240DHA1A_2.fq.gz
+HRH87_240DHA1A_part1.clean.R1.fq.gz
+HRH87_240DHA1A_part1.clean.R2.fq.gz
+HRH87_240DHA1A_part1.fastp.html
+HRH87_240DHA1A_part1.fastp.json
+kallisto_output_HRH87_240DHA1A_forward
+kallisto_output_HRH87_240DHA1A_reverse
+kallisto_output_HRH87_240DHA1A_unstranded
+Tue Dec  8 11:58:28 GMT 2026
+Tue Dec  8 11:58:29 GMT 2026
+
+about to remove scratch dir
+all done.
+Tue Dec  8 11:58:30 GMT 2026

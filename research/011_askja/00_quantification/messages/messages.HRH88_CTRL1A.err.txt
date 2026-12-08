@@ -1,0 +1,123 @@
+Detecting adapter sequence for read1...
+No adapter detected for read1
+
+Detecting adapter sequence for read2...
+ATCACATGCCTATCATATAGTAAAACCCAGCCCATGACCCCTAACAGGGGCCCTCTCAGC
+
+Read1 before filtering:
+total reads: 36179137
+total bases: 5426870550
+Q20 bases: 5340236142(98.4036%)
+Q30 bases: 5136637285(94.6519%)
+Q40 bases: 196943299(3.62904%)
+
+Read2 before filtering:
+total reads: 36179137
+total bases: 5426870550
+Q20 bases: 5318851840(98.0096%)
+Q30 bases: 5072953998(93.4784%)
+Q40 bases: 189162145(3.48566%)
+
+Read1 after filtering:
+total reads: 36120167
+total bases: 5410517715
+Q20 bases: 5325248589(98.424%)
+Q30 bases: 5122776520(94.6818%)
+Q40 bases: 196580671(3.63331%)
+
+Read2 after filtering:
+total reads: 36120167
+total bases: 5404465075
+Q20 bases: 5300328922(98.0731%)
+Q30 bases: 5056626946(93.5639%)
+Q40 bases: 188724651(3.49201%)
+
+Filtering result:
+reads passed filter: 72240334
+reads failed due to low quality: 16
+reads failed due to too many N: 0
+reads failed due to too short: 117924
+reads with adapter trimmed: 1495553
+bases trimmed due to adapters: 15139518
+reads with polyX in 3' end: 274563
+bases trimmed in polyX tail: 3321713
+
+Duplication rate: 12.1897%
+
+Insert size peak (evaluated by paired-end reads): 204
+
+JSON report: HRH88_CTRL1A_part1.fastp.json
+HTML report: HRH88_CTRL1A_part1.fastp.html
+
+/users/home/adrian/software/fastp/fastp -i /hpcdata/Mimir/shared/snaevar/Hildur/F24A430000789_CANfgyzR/soapnuke/clean/HRH88_CTRL1A/HRH88_CTRL1A_1.fq.gz -I /hpcdata/Mimir/shared/snaevar/Hildur/F24A430000789_CANfgyzR/soapnuke/clean/HRH88_CTRL1A/HRH88_CTRL1A_2.fq.gz -o HRH88_CTRL1A_part1.clean.R1.fq.gz -O HRH88_CTRL1A_part1.clean.R2.fq.gz --thread 16 --detect_adapter_for_pe --trim_poly_g --trim_poly_x --cut_tail --cut_window_size 4 --cut_mean_quality 20 --length_required 36 -h HRH88_CTRL1A_part1.fastp.html -j HRH88_CTRL1A_part1.fastp.json 
+fastp v1.0.1, time used: 248 seconds
+
+real	4m7.821s
+user	33m21.996s
+sys	0m17.300s
+
+[quant] fragment length distribution will be estimated from the data
+[index] k-mer length: 31
+[index] number of targets: 227,665
+[index] number of k-mers: 139,900,295
+[index] number of D-list k-mers: 5,477,475
+[quant] running in paired-end mode
+[quant] will process pair 1: HRH88_CTRL1A_part1.clean.R1.fq.gz
+                             HRH88_CTRL1A_part1.clean.R2.fq.gz
+[quant] finding pseudoalignments for the reads ...
+[progress] 1M reads processed (87.2% mapped)             [progress] 2M reads processed (87.1% mapped)             [progress] 3M reads processed (87.1% mapped)             [progress] 4M reads processed (87.1% mapped)             [progress] 5M reads processed (87.1% mapped)             [progress] 6M reads processed (87.2% mapped)             [progress] 7M reads processed (87.2% mapped)             [progress] 8M reads processed (87.2% mapped)             [progress] 9M reads processed (87.2% mapped)             [progress] 10M reads processed (87.2% mapped)             [progress] 11M reads processed (87.2% mapped)             [progress] 12M reads processed (87.2% mapped)             [progress] 13M reads processed (87.2% mapped)             [progress] 14M reads processed (87.2% mapped)             [progress] 15M reads processed (87.2% mapped)             [progress] 16M reads processed (87.2% mapped)             [progress] 17M reads processed (87.2% mapped)             [progress] 18M reads processed (87.2% mapped)             [progress] 19M reads processed (87.2% mapped)             [progress] 20M reads processed (87.2% mapped)             [progress] 21M reads processed (87.2% mapped)             [progress] 22M reads processed (87.2% mapped)             [progress] 23M reads processed (87.2% mapped)             [progress] 24M reads processed (87.2% mapped)             [progress] 25M reads processed (87.2% mapped)             [progress] 26M reads processed (87.2% mapped)             [progress] 27M reads processed (87.2% mapped)             [progress] 28M reads processed (87.2% mapped)             [progress] 29M reads processed (87.2% mapped)             [progress] 30M reads processed (87.2% mapped)             [progress] 31M reads processed (87.2% mapped)             [progress] 32M reads processed (87.2% mapped)             [progress] 33M reads processed (87.2% mapped)             [progress] 34M reads processed (87.2% mapped)             [progress] 35M reads processed (87.2% mapped)             [progress] 36M reads processed (87.2% mapped)             
+[quant] done 
+[quant] processed 36,120,167 reads, 31,498,339 reads pseudoaligned
+[quant] estimated average fragment length: 260.7
+[   em] quantifying the abundances ... done
+[   em] the Expectation-Maximization algorithm ran for 1,222 rounds
+[bstrp] number of EM bootstraps complete: 1[bstrp] number of EM bootstraps complete: 2[bstrp] number of EM bootstraps complete: 3[bstrp] number of EM bootstraps complete: 4[bstrp] number of EM bootstraps complete: 5[bstrp] number of EM bootstraps complete: 6[bstrp] number of EM bootstraps complete: 7[bstrp] number of EM bootstraps complete: 8[bstrp] number of EM bootstraps complete: 9[bstrp] number of EM bootstraps complete: 10[bstrp] number of EM bootstraps complete: 11[bstrp] number of EM bootstraps complete: 12[bstrp] number of EM bootstraps complete: 13[bstrp] number of EM bootstraps complete: 14[bstrp] number of EM bootstraps complete: 15[bstrp] number of EM bootstraps complete: 16[bstrp] number of EM bootstraps complete: 17[bstrp] number of EM bootstraps complete: 18[bstrp] number of EM bootstraps complete: 19[bstrp] number of EM bootstraps complete: 20[bstrp] number of EM bootstraps complete: 21[bstrp] number of EM bootstraps complete: 22[bstrp] number of EM bootstraps complete: 23[bstrp] number of EM bootstraps complete: 24[bstrp] number of EM bootstraps complete: 25[bstrp] number of EM bootstraps complete: 26[bstrp] number of EM bootstraps complete: 27[bstrp] number of EM bootstraps complete: 28[bstrp] number of EM bootstraps complete: 29[bstrp] number of EM bootstraps complete: 30[bstrp] number of EM bootstraps complete: 31[bstrp] number of EM bootstraps complete: 32[bstrp] number of EM bootstraps complete: 33[bstrp] number of EM bootstraps complete: 34[bstrp] number of EM bootstraps complete: 35[bstrp] number of EM bootstraps complete: 36[bstrp] number of EM bootstraps complete: 37[bstrp] number of EM bootstraps complete: 38[bstrp] number of EM bootstraps complete: 39[bstrp] number of EM bootstraps complete: 40[bstrp] number of EM bootstraps complete: 41[bstrp] number of EM bootstraps complete: 42[bstrp] number of EM bootstraps complete: 43[bstrp] number of EM bootstraps complete: 44[bstrp] number of EM bootstraps complete: 45[bstrp] number of EM bootstraps complete: 46[bstrp] number of EM bootstraps complete: 47[bstrp] number of EM bootstraps complete: 48[bstrp] number of EM bootstraps complete: 49[bstrp] number of EM bootstraps complete: 50[bstrp] number of EM bootstraps complete: 51[bstrp] number of EM bootstraps complete: 52[bstrp] number of EM bootstraps complete: 53[bstrp] number of EM bootstraps complete: 54[bstrp] number of EM bootstraps complete: 55[bstrp] number of EM bootstraps complete: 56[bstrp] number of EM bootstraps complete: 57[bstrp] number of EM bootstraps complete: 58[bstrp] number of EM bootstraps complete: 59[bstrp] number of EM bootstraps complete: 60[bstrp] number of EM bootstraps complete: 61[bstrp] number of EM bootstraps complete: 62[bstrp] number of EM bootstraps complete: 63[bstrp] number of EM bootstraps complete: 64[bstrp] number of EM bootstraps complete: 65[bstrp] number of EM bootstraps complete: 66[bstrp] number of EM bootstraps complete: 67[bstrp] number of EM bootstraps complete: 68[bstrp] number of EM bootstraps complete: 69[bstrp] number of EM bootstraps complete: 70[bstrp] number of EM bootstraps complete: 71[bstrp] number of EM bootstraps complete: 72[bstrp] number of EM bootstraps complete: 73[bstrp] number of EM bootstraps complete: 74[bstrp] number of EM bootstraps complete: 75[bstrp] number of EM bootstraps complete: 76[bstrp] number of EM bootstraps complete: 77[bstrp] number of EM bootstraps complete: 78[bstrp] number of EM bootstraps complete: 79[bstrp] number of EM bootstraps complete: 80[bstrp] number of EM bootstraps complete: 81[bstrp] number of EM bootstraps complete: 82[bstrp] number of EM bootstraps complete: 83[bstrp] number of EM bootstraps complete: 84[bstrp] number of EM bootstraps complete: 85[bstrp] number of EM bootstraps complete: 86[bstrp] number of EM bootstraps complete: 87[bstrp] number of EM bootstraps complete: 88[bstrp] number of EM bootstraps complete: 89[bstrp] number of EM bootstraps complete: 90[bstrp] number of EM bootstraps complete: 91[bstrp] number of EM bootstraps complete: 92[bstrp] number of EM bootstraps complete: 93[bstrp] number of EM bootstraps complete: 94[bstrp] number of EM bootstraps complete: 95[bstrp] number of EM bootstraps complete: 96[bstrp] number of EM bootstraps complete: 97[bstrp] number of EM bootstraps complete: 98[bstrp] number of EM bootstraps complete: 99[bstrp] number of EM bootstraps complete: 100
+
+
+real	12m44.988s
+user	175m8.701s
+sys	0m11.827s
+
+[quant] fragment length distribution will be estimated from the data
+[index] k-mer length: 31
+[index] number of targets: 227,665
+[index] number of k-mers: 139,900,295
+[index] number of D-list k-mers: 5,477,475
+[quant] running in paired-end mode
+[quant] will process pair 1: HRH88_CTRL1A_part1.clean.R1.fq.gz
+                             HRH88_CTRL1A_part1.clean.R2.fq.gz
+[quant] finding pseudoalignments for the reads ...
+[progress] 1M reads processed (2.2% mapped)             [progress] 2M reads processed (2.2% mapped)             [progress] 3M reads processed (2.2% mapped)             [progress] 4M reads processed (2.2% mapped)             [progress] 5M reads processed (2.2% mapped)             [progress] 6M reads processed (2.2% mapped)             [progress] 7M reads processed (2.2% mapped)             [progress] 8M reads processed (2.2% mapped)             [progress] 9M reads processed (2.2% mapped)             [progress] 10M reads processed (2.2% mapped)             [progress] 11M reads processed (2.2% mapped)             [progress] 12M reads processed (2.2% mapped)             [progress] 13M reads processed (2.2% mapped)             [progress] 14M reads processed (2.2% mapped)             [progress] 15M reads processed (2.2% mapped)             [progress] 16M reads processed (2.2% mapped)             [progress] 17M reads processed (2.2% mapped)             [progress] 18M reads processed (2.2% mapped)             [progress] 19M reads processed (2.2% mapped)             [progress] 20M reads processed (2.2% mapped)             [progress] 21M reads processed (2.2% mapped)             [progress] 22M reads processed (2.2% mapped)             [progress] 23M reads processed (2.2% mapped)             [progress] 24M reads processed (2.2% mapped)             [progress] 25M reads processed (2.2% mapped)             [progress] 26M reads processed (2.2% mapped)             [progress] 27M reads processed (2.2% mapped)             [progress] 28M reads processed (2.2% mapped)             [progress] 29M reads processed (2.2% mapped)             [progress] 30M reads processed (2.2% mapped)             [progress] 31M reads processed (2.2% mapped)             [progress] 32M reads processed (2.2% mapped)             [progress] 33M reads processed (2.2% mapped)             [progress] 34M reads processed (2.2% mapped)             [progress] 35M reads processed (2.2% mapped)             [progress] 36M reads processed (2.2% mapped)             
+[quant] done 
+[quant] processed 36,120,167 reads, 783,695 reads pseudoaligned
+[quant] estimated average fragment length: 233.5
+[   em] quantifying the abundances ... done
+[   em] the Expectation-Maximization algorithm ran for 971 rounds
+[bstrp] number of EM bootstraps complete: 1[bstrp] number of EM bootstraps complete: 2[bstrp] number of EM bootstraps complete: 3[bstrp] number of EM bootstraps complete: 4[bstrp] number of EM bootstraps complete: 5[bstrp] number of EM bootstraps complete: 6[bstrp] number of EM bootstraps complete: 7[bstrp] number of EM bootstraps complete: 8[bstrp] number of EM bootstraps complete: 9[bstrp] number of EM bootstraps complete: 10[bstrp] number of EM bootstraps complete: 11[bstrp] number of EM bootstraps complete: 12[bstrp] number of EM bootstraps complete: 13[bstrp] number of EM bootstraps complete: 14[bstrp] number of EM bootstraps complete: 15[bstrp] number of EM bootstraps complete: 16[bstrp] number of EM bootstraps complete: 17[bstrp] number of EM bootstraps complete: 18[bstrp] number of EM bootstraps complete: 19[bstrp] number of EM bootstraps complete: 20[bstrp] number of EM bootstraps complete: 21[bstrp] number of EM bootstraps complete: 22[bstrp] number of EM bootstraps complete: 23[bstrp] number of EM bootstraps complete: 24[bstrp] number of EM bootstraps complete: 25[bstrp] number of EM bootstraps complete: 26[bstrp] number of EM bootstraps complete: 27[bstrp] number of EM bootstraps complete: 28[bstrp] number of EM bootstraps complete: 29[bstrp] number of EM bootstraps complete: 30[bstrp] number of EM bootstraps complete: 31[bstrp] number of EM bootstraps complete: 32[bstrp] number of EM bootstraps complete: 33[bstrp] number of EM bootstraps complete: 34[bstrp] number of EM bootstraps complete: 35[bstrp] number of EM bootstraps complete: 36[bstrp] number of EM bootstraps complete: 37[bstrp] number of EM bootstraps complete: 38[bstrp] number of EM bootstraps complete: 39[bstrp] number of EM bootstraps complete: 40[bstrp] number of EM bootstraps complete: 41[bstrp] number of EM bootstraps complete: 42[bstrp] number of EM bootstraps complete: 43[bstrp] number of EM bootstraps complete: 44[bstrp] number of EM bootstraps complete: 45[bstrp] number of EM bootstraps complete: 46[bstrp] number of EM bootstraps complete: 47[bstrp] number of EM bootstraps complete: 48[bstrp] number of EM bootstraps complete: 49[bstrp] number of EM bootstraps complete: 50[bstrp] number of EM bootstraps complete: 51[bstrp] number of EM bootstraps complete: 52[bstrp] number of EM bootstraps complete: 53[bstrp] number of EM bootstraps complete: 54[bstrp] number of EM bootstraps complete: 55[bstrp] number of EM bootstraps complete: 56[bstrp] number of EM bootstraps complete: 57[bstrp] number of EM bootstraps complete: 58[bstrp] number of EM bootstraps complete: 59[bstrp] number of EM bootstraps complete: 60[bstrp] number of EM bootstraps complete: 61[bstrp] number of EM bootstraps complete: 62[bstrp] number of EM bootstraps complete: 63[bstrp] number of EM bootstraps complete: 64[bstrp] number of EM bootstraps complete: 65[bstrp] number of EM bootstraps complete: 66[bstrp] number of EM bootstraps complete: 67[bstrp] number of EM bootstraps complete: 68[bstrp] number of EM bootstraps complete: 69[bstrp] number of EM bootstraps complete: 70[bstrp] number of EM bootstraps complete: 71[bstrp] number of EM bootstraps complete: 72[bstrp] number of EM bootstraps complete: 73[bstrp] number of EM bootstraps complete: 74[bstrp] number of EM bootstraps complete: 75[bstrp] number of EM bootstraps complete: 76[bstrp] number of EM bootstraps complete: 77[bstrp] number of EM bootstraps complete: 78[bstrp] number of EM bootstraps complete: 79[bstrp] number of EM bootstraps complete: 80[bstrp] number of EM bootstraps complete: 81[bstrp] number of EM bootstraps complete: 82[bstrp] number of EM bootstraps complete: 83[bstrp] number of EM bootstraps complete: 84[bstrp] number of EM bootstraps complete: 85[bstrp] number of EM bootstraps complete: 86[bstrp] number of EM bootstraps complete: 87[bstrp] number of EM bootstraps complete: 88[bstrp] number of EM bootstraps complete: 89[bstrp] number of EM bootstraps complete: 90[bstrp] number of EM bootstraps complete: 91[bstrp] number of EM bootstraps complete: 92[bstrp] number of EM bootstraps complete: 93[bstrp] number of EM bootstraps complete: 94[bstrp] number of EM bootstraps complete: 95[bstrp] number of EM bootstraps complete: 96[bstrp] number of EM bootstraps complete: 97[bstrp] number of EM bootstraps complete: 98[bstrp] number of EM bootstraps complete: 99[bstrp] number of EM bootstraps complete: 100
+
+
+real	3m45.289s
+user	53m39.606s
+sys	0m5.690s
+
+[quant] fragment length distribution will be estimated from the data
+[index] k-mer length: 31
+[index] number of targets: 227,665
+[index] number of k-mers: 139,900,295
+[index] number of D-list k-mers: 5,477,475
+[quant] running in paired-end mode
+[quant] will process pair 1: HRH88_CTRL1A_part1.clean.R1.fq.gz
+                             HRH88_CTRL1A_part1.clean.R2.fq.gz
+[quant] finding pseudoalignments for the reads ...
+[progress] 1M reads processed (88.3% mapped)             [progress] 2M reads processed (88.3% mapped)             [progress] 3M reads processed (88.2% mapped)             [progress] 4M reads processed (88.3% mapped)             [progress] 5M reads processed (88.3% mapped)             [progress] 6M reads processed (88.3% mapped)             [progress] 7M reads processed (88.3% mapped)             [progress] 8M reads processed (88.3% mapped)             [progress] 9M reads processed (88.3% mapped)             [progress] 10M reads processed (88.3% mapped)             [progress] 11M reads processed (88.3% mapped)             [progress] 12M reads processed (88.3% mapped)             [progress] 13M reads processed (88.3% mapped)             [progress] 14M reads processed (88.3% mapped)             [progress] 15M reads processed (88.3% mapped)             [progress] 16M reads processed (88.3% mapped)             [progress] 17M reads processed (88.4% mapped)             [progress] 18M reads processed (88.4% mapped)             [progress] 19M reads processed (88.3% mapped)             [progress] 20M reads processed (88.3% mapped)             [progress] 21M reads processed (88.3% mapped)             [progress] 22M reads processed (88.3% mapped)             [progress] 23M reads processed (88.3% mapped)             [progress] 24M reads processed (88.3% mapped)             [progress] 25M reads processed (88.3% mapped)             [progress] 26M reads processed (88.3% mapped)             [progress] 27M reads processed (88.3% mapped)             [progress] 28M reads processed (88.3% mapped)             [progress] 29M reads processed (88.3% mapped)             [progress] 30M reads processed (88.3% mapped)             [progress] 31M reads processed (88.3% mapped)             [progress] 32M reads processed (88.3% mapped)             [progress] 33M reads processed (88.3% mapped)             [progress] 34M reads processed (88.3% mapped)             [progress] 35M reads processed (88.3% mapped)             [progress] 36M reads processed (88.3% mapped)             
+[quant] done 
+[quant] processed 36,120,167 reads, 31,902,351 reads pseudoaligned
+[quant] estimated average fragment length: 260.1
+[   em] quantifying the abundances ... done
+[   em] the Expectation-Maximization algorithm ran for 1,289 rounds
+[bstrp] number of EM bootstraps complete: 1[bstrp] number of EM bootstraps complete: 2[bstrp] number of EM bootstraps complete: 3[bstrp] number of EM bootstraps complete: 4[bstrp] number of EM bootstraps complete: 5[bstrp] number of EM bootstraps complete: 6[bstrp] number of EM bootstraps complete: 7[bstrp] number of EM bootstraps complete: 8[bstrp] number of EM bootstraps complete: 9[bstrp] number of EM bootstraps complete: 10[bstrp] number of EM bootstraps complete: 11[bstrp] number of EM bootstraps complete: 12[bstrp] number of EM bootstraps complete: 13[bstrp] number of EM bootstraps complete: 14[bstrp] number of EM bootstraps complete: 15[bstrp] number of EM bootstraps complete: 16[bstrp] number of EM bootstraps complete: 17[bstrp] number of EM bootstraps complete: 18[bstrp] number of EM bootstraps complete: 19[bstrp] number of EM bootstraps complete: 20[bstrp] number of EM bootstraps complete: 21[bstrp] number of EM bootstraps complete: 22[bstrp] number of EM bootstraps complete: 23[bstrp] number of EM bootstraps complete: 24[bstrp] number of EM bootstraps complete: 25[bstrp] number of EM bootstraps complete: 26[bstrp] number of EM bootstraps complete: 27[bstrp] number of EM bootstraps complete: 28[bstrp] number of EM bootstraps complete: 29[bstrp] number of EM bootstraps complete: 30[bstrp] number of EM bootstraps complete: 31[bstrp] number of EM bootstraps complete: 32[bstrp] number of EM bootstraps complete: 33[bstrp] number of EM bootstraps complete: 34[bstrp] number of EM bootstraps complete: 35[bstrp] number of EM bootstraps complete: 36[bstrp] number of EM bootstraps complete: 37[bstrp] number of EM bootstraps complete: 38[bstrp] number of EM bootstraps complete: 39[bstrp] number of EM bootstraps complete: 40[bstrp] number of EM bootstraps complete: 41[bstrp] number of EM bootstraps complete: 42[bstrp] number of EM bootstraps complete: 43[bstrp] number of EM bootstraps complete: 44[bstrp] number of EM bootstraps complete: 45[bstrp] number of EM bootstraps complete: 46[bstrp] number of EM bootstraps complete: 47[bstrp] number of EM bootstraps complete: 48[bstrp] number of EM bootstraps complete: 49[bstrp] number of EM bootstraps complete: 50[bstrp] number of EM bootstraps complete: 51[bstrp] number of EM bootstraps complete: 52[bstrp] number of EM bootstraps complete: 53[bstrp] number of EM bootstraps complete: 54[bstrp] number of EM bootstraps complete: 55[bstrp] number of EM bootstraps complete: 56[bstrp] number of EM bootstraps complete: 57[bstrp] number of EM bootstraps complete: 58[bstrp] number of EM bootstraps complete: 59[bstrp] number of EM bootstraps complete: 60[bstrp] number of EM bootstraps complete: 61[bstrp] number of EM bootstraps complete: 62[bstrp] number of EM bootstraps complete: 63[bstrp] number of EM bootstraps complete: 64[bstrp] number of EM bootstraps complete: 65[bstrp] number of EM bootstraps complete: 66[bstrp] number of EM bootstraps complete: 67[bstrp] number of EM bootstraps complete: 68[bstrp] number of EM bootstraps complete: 69[bstrp] number of EM bootstraps complete: 70[bstrp] number of EM bootstraps complete: 71[bstrp] number of EM bootstraps complete: 72[bstrp] number of EM bootstraps complete: 73[bstrp] number of EM bootstraps complete: 74[bstrp] number of EM bootstraps complete: 75[bstrp] number of EM bootstraps complete: 76[bstrp] number of EM bootstraps complete: 77[bstrp] number of EM bootstraps complete: 78[bstrp] number of EM bootstraps complete: 79[bstrp] number of EM bootstraps complete: 80[bstrp] number of EM bootstraps complete: 81[bstrp] number of EM bootstraps complete: 82[bstrp] number of EM bootstraps complete: 83[bstrp] number of EM bootstraps complete: 84[bstrp] number of EM bootstraps complete: 85[bstrp] number of EM bootstraps complete: 86[bstrp] number of EM bootstraps complete: 87[bstrp] number of EM bootstraps complete: 88[bstrp] number of EM bootstraps complete: 89[bstrp] number of EM bootstraps complete: 90[bstrp] number of EM bootstraps complete: 91[bstrp] number of EM bootstraps complete: 92[bstrp] number of EM bootstraps complete: 93[bstrp] number of EM bootstraps complete: 94[bstrp] number of EM bootstraps complete: 95[bstrp] number of EM bootstraps complete: 96[bstrp] number of EM bootstraps complete: 97[bstrp] number of EM bootstraps complete: 98[bstrp] number of EM bootstraps complete: 99[bstrp] number of EM bootstraps complete: 100
+
+
+real	12m57.175s
+user	175m7.985s
+sys	0m8.944s
